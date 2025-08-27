@@ -37,7 +37,6 @@ defmodule LvTestWeb.BoxesLive do
     original_x = box.original_x
     original_y = box.original_y
 
-    # Update the box position
     updated_boxes =
       Enum.map(socket.assigns.boxes, fn box ->
         if box.id == id do

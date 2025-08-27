@@ -1,6 +1,5 @@
 <Layouts.app flash={@flash}>
   <div class="min-h-screen bg-gray-100 relative">
-    <!-- Draggable boxes container -->
     <div class="relative w-full h-[calc(100vh-4rem)] overflow-hidden">
       <%= for box <- @boxes do %>
         <div
@@ -18,8 +17,7 @@
         </div>
       <% end %>
     </div>
-    
-<!-- Status line at bottom -->
+
     <div class="fixed bottom-0 left-0 right-0 bg-gray-800 text-white p-4 text-center">
       <p class="text-lg font-mono">{@status}</p>
     </div>
