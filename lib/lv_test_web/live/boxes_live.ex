@@ -59,10 +59,10 @@ defmodule LvTestWeb.BoxesLive do
     Enum.map(1..10, fn i ->
       %{
         id: "box-#{i}",
-        x: :rand.uniform(800),
-        y: :rand.uniform(400),
-        original_x: :rand.uniform(800),
-        original_y: :rand.uniform(400),
+        x: :rand.uniform(800 - 64),
+        y: :rand.uniform(400 - 64),
+        original_x: :rand.uniform(800 - 64),
+        original_y: :rand.uniform(400 - 64),
         color: Enum.at(@colors, i - 1)
       }
     end)
