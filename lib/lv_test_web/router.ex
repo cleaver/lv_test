@@ -19,6 +19,7 @@ defmodule LvTestWeb.Router do
 
     get "/", PageController, :home
     live "/boxes", BoxesLive
+    live "/count", CounterLive
   end
 
   # Other scopes may use custom stacks.
